@@ -8,6 +8,6 @@ permissions:
   contents: read
 jobs:
   conformance:
-    uses: johntfoster/research-agent-workflows/.github/workflows/research-conformance.yml@74309a56c009d65aa83f7729e6775fb8fea340ce
+    uses: johntfoster/research-agent-workflows/.github/workflows/research-conformance.yml@26bba699cacd51085390f2857791d1ecac2ee3c3
   package:
-    uses: johntfoster/research-agent-workflows/.github/workflows/research-release.yml@74309a56c009d65aa83f7729e6775fb8fea340ce
+    uses: johntfoster/research-agent-workflows/.github/workflows/research-release.yml@26bba699cacd51085390f2857791d1ecac2ee3c3

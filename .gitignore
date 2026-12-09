@@ -21,3 +21,7 @@ __pycache__/
 
 # Published FE evidence: solver logs are declared in fe-evidence/manifest.json
 !fe-evidence/**/*.log
+/.claude/skills/
+/.agents/skills/
+/.opencode/skills/
+/.codex/skills/

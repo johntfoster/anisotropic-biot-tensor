@@ -39,10 +39,9 @@
 
 ## Agent skill registration
 
-- Canonical shared skills live in `.agent/shared/skills/<name>/SKILL.md`.
-- `agent-profile.json` maps each harness to its skill
-  discovery directory. Re-register the one-way skill links after a fresh clone
-  or when switching harnesses.
+The pinned `.agent/shared/skills` catalog is canonical. Preserve paper-local
+skills in `agent_local/skills`. Use the managed shared workflow setup below;
+legacy `agent_environment` entry points are compatibility paths only.
 
 ## Project scope
 
@@ -105,3 +104,18 @@
   `build/` and is never committed.
 - Run `tools/agentctl check --profile manuscript` for manuscript tooling and
   the smallest focused validation appropriate to the change.
+
+<!-- shared-research-workflow:start -->
+## Shared research workflow
+
+Read this repository's `AGENTS.md` and `.agent/shared/AGENTS.shared.md`.
+Local scientific scope, source authority, author decisions and acceptance rules
+remain controlling. Shared skills are canonical in `.agent/shared/skills/`;
+project-specific skills remain in `agent_local/skills/`.
+Route substantive work with `python3 .agent/shared/tools/agentctl route "<task>"`.
+Use the four conditional collaboration checkpoints in `AGENTS.shared.md` when
+resuming, applying author corrections, diagnosing numerics or repeating reviews.
+After cloning and initializing the pinned submodule, run
+`python3 .agent/shared/tools/sync_agent_workflows.py`; use `--check` to audit.
+Installation does not authorize manuscript edits, simulations or publication.
+<!-- shared-research-workflow:end -->
