@@ -41,7 +41,9 @@
 
 The pinned `.agent/shared/skills` catalog is canonical. Preserve paper-local
 skills in `agent_local/skills`. Use the managed shared workflow setup below;
-legacy `agent_environment` entry points are compatibility paths only.
+Biot-specific routing, checklists and the MOOSE failure runbook are in
+`agent_local/workflows/`; where a shared skill names `agent_workflows/...`,
+read the same file under `agent_local/workflows/`.
 
 ## Project scope
 
@@ -53,7 +55,7 @@ legacy `agent_environment` entry points are compatibility paths only.
 
 ## Author prose, notation, and derivation
 
-- Read `author_style_profile.md` before editing manuscript text, captions,
+- Read `agent_local/author_style_profile.md` before editing manuscript text, captions,
   tables, documentation, or agent instructions. Read `main.tex`, including
   its macros, before interpreting included equations.
 - Use `\mathbb{}` for fourth-order tensor symbols, including stiffnesses

@@ -62,7 +62,7 @@ The script is a surface scanner, not a proof checker. Use its output to focus so
 
 ## Local paper requirements
 
-Read `author_style_profile.md` and the notation rules in `AGENTS.md`. The
+Read `agent_local/author_style_profile.md` and the notation rules in `AGENTS.md`. The
 canonical root is `main.tex`, with macros in its preamble, and the sole
 preview is `build/main.pdf`. Local rules require numbered, descriptively
 labeled displays and `align` for multistep derivations. Use existing physical

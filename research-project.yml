@@ -80,5 +80,20 @@
     "physical_validation": "Not performed; synthetic parameters and numerical verification only."
   },
   "next_milestone": "Implement and verify coupled MOOSE examples; publish verified evidence; complete independent review and three Foster editing cycles.",
-  "title": "An anisotropic Biot tensor from mineral stress and distention work"
+  "title": "An anisotropic Biot tensor from mineral stress and distention work",
+  "layout": {
+    "code": ["moose_app"],
+    "allow": {
+      "main.tex": "manuscript root, kept at the repository root until the author moves it into paper/ (tools, site and hashes use root paths)",
+      "sections": "manuscript sections included by main.tex at the repository root",
+      "fe-evidence": "recorded MOOSE runs the figures, examples, numerical supplement and companion site read and hash",
+      "VISION.md": "the scientific claim AGENTS.md names as authority",
+      "research-dependencies.yml": "declares the pinned upstream simulator source AGENTS.md permits"
+    },
+    "validation_allow": {
+      "validation/equation_to_moose_map.yml": "equation-to-MOOSE traceability map kept for reviewers",
+      "validation/theory_traceability.yml": "theory traceability record kept for reviewers",
+      "validation/reference-data/*": "reference-data contract and MMS reference notes for the verification examples"
+    }
+  }
 }

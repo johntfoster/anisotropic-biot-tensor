@@ -80,7 +80,8 @@ calibration. See `examples/conformal_model.py` for the equation mapping.
 `examples/finite_pressure.py` belongs to the archived earlier formulation;
 it does not generate current manuscript results. Earlier reviews retain
 their original hashes and are not acceptance evidence for the current paper.
-See `reviews/README.md` for the active review cycle.
+Review cycles are kept out of `main`; they remain in git history (tag
+`archive/pre-cleanup`).
 
 The pore-fabric distention law is re-checked independently with
 `python3 examples/verify_fabric.py`, which compares a NumPy re-implementation
@@ -121,7 +122,7 @@ reference-comparison figures used in `sections/finite_elements.tex`.
 
 ## Instructions and provenance
 
-Read `AGENTS.md` and `author_style_profile.md` first. Adapted manuscript
+Read `AGENTS.md` and `agent_local/author_style_profile.md` first. Adapted manuscript
 skills are under `agent_local/skills/biot-*/`. Their pinned source and the
 scope of the transfer are recorded in
 `provenance/companion-guidance-transfer.md`.
