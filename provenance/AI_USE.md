@@ -5,14 +5,14 @@ Status: **Active**
 
 ## Journal-facing statement
 
-From 13 September 2026 through the latest covered commit on 22 December 2026, the author used OpenAI Codex (GPT-5.6 Sol, GPT-5.6 Terra, GPT-6 Astra), GitHub Copilot (DeepSeek V4 Flash, DeepSeek V4 Pro, Qwen3-Coder-Next (Q4_K_M), Qwen3.6 (27B)), OpenClaw (GPT-5.6 Sol, DeepSeek V4 Flash), and Claude Code (Claude Opus 5.5) within an author-directed, version-controlled manuscript-development workflow. Model versions remain unknown where request metadata is unavailable. AI assistance was used for proposing and critiquing prose; examining notation and equation references; auditing derivational consistency; identifying candidate literature and bibliographic issues; supporting LaTeX quality assurance; supporting reproducible theoretical-manuscript development. The author determined the scientific questions, theoretical structure, assumptions, mathematical arguments, physical interpretations, and final wording. Every accepted change was reviewed by the author; equations and citations were checked against manuscript source and primary literature as applicable, and computational changes were subjected to the repository's applicable validation procedures. AI output was not treated as a scholarly source or credited with authorship. The author takes full responsibility for the accuracy, originality, and integrity of the work.
+From 13 September 2026 through the latest covered commit on 23 December 2026, the author used OpenAI Codex (GPT-5.6 Sol, GPT-5.6 Terra, GPT-6 Astra), GitHub Copilot (DeepSeek V4 Flash, DeepSeek V4 Pro, Qwen3-Coder-Next (Q4_K_M), Qwen3.6 (27B)), OpenClaw (GPT-5.6 Sol, DeepSeek V4 Flash), and Claude Code (Claude Opus 5.5) within an author-directed, version-controlled manuscript-development workflow. Model versions remain unknown where request metadata is unavailable. AI assistance was used for proposing and critiquing prose; examining notation and equation references; auditing derivational consistency; identifying candidate literature and bibliographic issues; supporting LaTeX quality assurance; supporting reproducible theoretical-manuscript development. The author determined the scientific questions, theoretical structure, assumptions, mathematical arguments, physical interpretations, and final wording. Every accepted change was reviewed by the author; equations and citations were checked against manuscript source and primary literature as applicable, and computational changes were subjected to the repository's applicable validation procedures. AI output was not treated as a scholarly source or credited with authorship. The author takes full responsibility for the accuracy, originality, and integrity of the work.
 
 
 
 ## Record boundaries
 
 - First manuscript-touching commit: `00a4dd4c9b41caad4215a82c7ed2a6b18d71273a` (13 September 2026).
-- Coverage endpoint: the latest covered commit on 22 December 2026.
+- Coverage endpoint: the latest covered commit on 23 December 2026.
 - Public record: https://github.com/johntfoster/anisotropic-biot-tensor
 - Model versions: Model versions remain unknown where request metadata is unavailable.
 - Supplemental development record: No supplemental session inventory is registered.
