@@ -13,8 +13,8 @@
   "workflow": {
     "repository": "https://github.com/johntfoster/research-agent-workflows",
     "path": ".agent/shared",
-    "revision": "cf80cfebe249518922b07f961023dee4ae0f527e",
-    "release": "v0.19.3"
+    "revision": "91510d848acdaff0eaca66bc1d40cdcf8fd0d09a",
+    "release": "v0.19.6"
   },
   "maintenance": {
     "objective": "2026-09-20 author-authorized MOOSE implementation, coupled FE verification, website and manuscript review",
