@@ -575,7 +575,7 @@
       "destination": "scientific-snapshot.json",
       "kind": "provenance",
       "label": "exact FE source and evidence snapshot",
-      "sha256": "c8998efa59ffcd65a693780be19782bf6ff6018bb023f89b253652124a53adac"
+      "sha256": "371e8b5ecfaf63ef68238eca8f54cbdcce16268c210c600a786a4488998cc05d"
     },
     {
       "id": "tensor-verification",

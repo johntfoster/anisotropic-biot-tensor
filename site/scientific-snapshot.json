@@ -70,7 +70,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "02b01106251f65289f2281f7cb12c5631ce10c3a5e710db73bc2d040ff0a4b6a"
+      "sha256": "ca8f781c0b671e9076131c1089520dd5ed69dde631c546dfa4bab8aa40df7b8e"
     },
     {
       "path": "moose_app/include/base/AnisotropicBiotApp.h",
