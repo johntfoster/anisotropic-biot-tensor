@@ -19,10 +19,20 @@
     "name": "C++ (MOOSE)",
     "label": "C++",
     "description": "the MOOSE source at the line that evaluates the equation",
-    "dirs": ["moose_app/src", "moose_app/include"],
-    "suffixes": [".C", ".h"]
+    "dirs": [
+      "moose_app/src",
+      "moose_app/include"
+    ],
+    "suffixes": [
+      ".C",
+      ".h"
+    ]
   },
   "pgf_without_pdf": "typeset",
-  "pgf_preamble": ["\\usepackage{lmodern}", "\\usepackage{amsmath}"],
-  "examples_dir": "examples"
+  "pgf_preamble": [
+    "\\usepackage{lmodern}",
+    "\\usepackage{amsmath}"
+  ],
+  "examples_dir": "examples",
+  "macros_tex": "defs.tex"
 }

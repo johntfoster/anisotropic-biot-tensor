@@ -1,6 +1,10 @@
 {
   "files": [
     {
+      "path": "defs.tex",
+      "sha256": "21d19e7d582419dcf3a3368f4cbf5ee8bc776632fe0ea5570684f9f2d520462d"
+    },
+    {
       "path": "examples/conformal_experiments.py",
       "sha256": "12b8f09e8c49f4b00185b660cd0e937fe477a56b6790afad273907e4db3a9334"
     },
@@ -70,7 +74,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "ca8f781c0b671e9076131c1089520dd5ed69dde631c546dfa4bab8aa40df7b8e"
+      "sha256": "fc3a578be57f488ff6cf1cb4dcee037f98bb1c7baa320175f5a01d75771a9eb6"
     },
     {
       "path": "moose_app/include/base/AnisotropicBiotApp.h",
